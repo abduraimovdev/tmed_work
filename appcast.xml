@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+    <channel>
+        <title>TMED DOCTOR</title>
+        <description>Most recent updates to TMED DOCTOR</description>
+        <language>en</language>
+        <item>
+            <title>Version 1.0.11+3</title>
+            <appId>com.dwed.dwedkassa</appId>
+            <description>
+                 <ul> 
+                        <li>Auto update Ukam 6</li>
+                        <li>Tinchmi Ukam 5</li>
+                    </ul> 
+            </description>
+            <pubDate>Sun, 7 avgust 2024 12:00:00 +0800</pubDate>
+            <enclosure url="https://github.com/abduraimovdev/tmed_work/releases/download/v1.0.11%2B3/dwed_work_new_ui-1.0.11+3-windows-setup.exe"
+                sparkle:dsaSignature="MD0CHQDKkNLGFbOIHhqlLTmQLLBoAuk1v/ss9UlArsSDAhxezVXyeYa8xSJgezdJvalsFs79NXFIY9lYSJyS"
+                sparkle:version="1.0.11+3"
+                sparkle:os="windows"
+                length="0"
+                type="application/octet-stream" />
+        </item>
+    </channel>
+</rss>
